@@ -33,9 +33,7 @@ $$
 BS=\frac{1}{N}\sum_{i=1}^{N}(p_i-y_i)^2,\qquad r=\frac{1}{N}\sum_{i=1}^{N} y_i
 $$
 
-$$
-\operatorname{Score}=\max\left(0,\;100000\left(1-\frac{BS}{r(1-r)}\right)\right)
-$$
+$$\operatorname{Score}=\max\left(0,\;100000\left(1-\frac{BS}{r(1-r)}\right)\right)$$
 
 $p_i$는 예측 확률, $y_i$는 실제 이진 정답, $r$은 평가 데이터의 비공개 평균 제구 성공률입니다. 따라서 분류 정확도와 함께 예측 확률의 보정(calibration)이 중요합니다.
 
