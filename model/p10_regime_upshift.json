@@ -1,0 +1,14 @@
+{
+  "version": "p10_regime_upshift_1",
+  "state": "p10_r_prior_state_2025.joblib",
+  "current_strength": 100.0,
+  "max_rate_improvement": 0.08,
+  "alpha": 0.06666666666666667,
+  "max_probability_correction": 0.005333333333333333,
+  "apply_game_type": "R",
+  "relative_to_p10": 0.6666666666666666,
+  "purpose": "quadratic leaderboard probe before final exact tuning",
+  "uses_test_distribution": false,
+  "uses_other_test_rows": false,
+  "uses_test_labels": false
+}

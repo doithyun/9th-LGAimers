@@ -1,0 +1,18 @@
+# Official competition files and generated results
+/data/
+/output/
+/derived_training_data/
+/submit.zip
+*.csv
+*.parquet
+!docs/p10_validation_summary.csv
+
+# Local environments and caches
+.venv/
+.venv_model/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+.env
+.env.*

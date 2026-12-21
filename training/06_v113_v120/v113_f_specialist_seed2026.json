@@ -1,0 +1,12 @@
+{
+  "version": "v113_f_seed_ensemble_1",
+  "seed": 2026,
+  "rows": 30010,
+  "target_rate": 0.45928023992002664,
+  "trees": 450,
+  "features": 70,
+  "fit_seconds": 39.288115200120956,
+  "source_season": 2024,
+  "target_season": 2025,
+  "uses_test_data": false
+}

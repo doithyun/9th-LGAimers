@@ -1,0 +1,7 @@
+-r requirements.txt
+torch==2.7.1
+pandas==2.0.3
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.8.0
+joblib==1.5.3

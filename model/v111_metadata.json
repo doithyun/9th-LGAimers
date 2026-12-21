@@ -1,0 +1,120 @@
+{
+  "version": "v211_fast_v121_v113_f_union_2025_1",
+  "canonical_base": {
+    "name": "V85 w40 symmetric",
+    "expert_weight": 0.4,
+    "recent_gate_n": 1200.0,
+    "recent_clip": 0.12,
+    "symmetric_alpha": -0.27466459492740136
+  },
+  "v95": {
+    "type_strength": 80.0,
+    "state_context_strength": 80.0,
+    "current_strength": 160.0,
+    "context_gate": 30.0,
+    "scale": 0.45,
+    "application": "R rows only",
+    "state_source": "official aligned 2024 rows only"
+  },
+  "v91": {
+    "spec": {
+      "name": "hier_prior_ids_d4",
+      "use_prior_f": true,
+      "use_tm": false,
+      "use_ids": true,
+      "iterations": 450,
+      "depth": 4,
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 50.0,
+      "random_strength": 1.0,
+      "random_seed": 91
+    },
+    "blend_weight": 0.6,
+    "fit_rows": "official 2024 F only",
+    "prior_lookup_source": "official 2024 F labels only",
+    "application": "F rows only"
+  },
+  "v120_noid_gate": {
+    "profile": "balanced_d4_d5",
+    "models": [
+      {
+        "file": "v120_f_noids_d4_2025.cbm",
+        "weight": 0.5
+      },
+      {
+        "file": "v120_f_noids_d5_2025.cbm",
+        "weight": 0.5
+      }
+    ],
+    "early_weight": 0.75,
+    "mid_weight": 0.5,
+    "late_weight": 0.0,
+    "month_definition": "early<=6, mid=7..8, late>=9",
+    "feature_change": "remove pitcher/batter/team ID categoricals; retain frozen prior-season numeric maps",
+    "fit_rows": "official 2024 F only",
+    "test_aggregates": false
+  },
+  "row_independence": {
+    "test_aggregates": false,
+    "test_distribution_statistics": false,
+    "test_order_features": false,
+    "other_test_rows_used": false,
+    "fallbacks": "frozen prior-season maps or fixed row-local scalars only"
+  },
+  "validation_gate": {
+    "artifact": "baseball_v111_safe_stack/artifacts/v111_profile_diagnostic.json",
+    "profile": "symmetric",
+    "full_gain_bss": 13.175262326481288,
+    "sep_plus_gain_bss": 9.362537751977925
+  },
+  "source_hashes": {
+    "official_train_csv": "d2081186b458b49f60b082be480c273135833e15ba59a76d033af28bcf8763ff",
+    "aligned_official_pitch_types": "b50c888875ba793888409e95de5ab138c0d612a95b34d892b1c55c2eb20487e3",
+    "source_inference_script": "938ba18054e690ba97d8212d713298f47bf4038914cdc586304da22531599a97",
+    "fixed_v41_helper": "3026532064b673e993410e0a0e811d78a050411f0eb9bbc78f237581ae56bb4e",
+    "frozen_v91_selection": "8e28a067ab5bfa17d95023adffec0809b1420fa37162691793b4248ed32c9be9",
+    "predeclared_v91_w60": "ad9e484b4ca25b3a75298b7bca80d3a4e818a9926a1689340e9af58412881f21",
+    "frozen_v95_source": "23b0a3431b86990a1c209f5122097a9bc1da63ab07860593e50115dc112e0e7f"
+  },
+  "training": {
+    "f_rows": 30010,
+    "f_target_rate": 0.45928023992002664,
+    "f_model_seconds_2_threads": 32.470484495162964,
+    "task_type": "CPU",
+    "thread_count": 2
+  },
+  "integrity": {
+    "v91_feature_equivalence": {
+      "rows": {
+        "2024": 30010,
+        "2025": 30010
+      },
+      "numeric_max_abs_difference": 0.0,
+      "categorical_mismatches": 0,
+      "passes": true
+    },
+    "v95_equivalence": {
+      "aligned_2024_rows": 197126,
+      "official_target_max_abs_difference": 0.0,
+      "official_pitcher_matches": true,
+      "transform_probe_rows": 5,
+      "transform_max_abs_difference": 0.0,
+      "passes": true
+    },
+    "source_v80_weight_before_restore": 0.25
+  },
+  "v113_f_seed_ensemble": {
+    "base_seed": 91,
+    "extra_seed": 2026,
+    "model_file": "v113_f_specialist_seed2026.cbm",
+    "extra_weight": 0.5,
+    "final_v91_blend_weight": 0.6,
+    "validation": "2023_to_2024_forward",
+    "v111_oof_score": 958.342170023269,
+    "v113_oof_score": 959.940619,
+    "uses_2025_labels": false,
+    "uses_test_distribution": false,
+    "uses_other_test_rows": false,
+    "integration": "average ID seeds first, then apply the frozen V121 no-ID month gate"
+  }
+}

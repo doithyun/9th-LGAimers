@@ -1,0 +1,743 @@
+{
+  "version": "v41_offset_logloss_1",
+  "folds": [
+    2022,
+    2023,
+    2024
+  ],
+  "feature_selection_years": [
+    2020,
+    2021
+  ],
+  "forward": {
+    "2022": {
+      "anchor": {
+        "rows": 247472,
+        "brier": 0.2461373200640343,
+        "bss": 1214.5786085018262,
+        "pred_mean": 0.5307060273234968,
+        "target_mean": 0.5289204435249241
+      },
+      "raw": {
+        "rows": 247472,
+        "brier": 0.24304499072081473,
+        "bss": 2455.662476530318,
+        "pred_mean": 0.5302007681247406,
+        "target_mean": 0.5289204435249241
+      },
+      "best_iteration": 252
+    },
+    "2023": {
+      "anchor": {
+        "rows": 245525,
+        "brier": 0.2490188442954767,
+        "bss": 392.4615531251008,
+        "pred_mean": 0.5177606261708734,
+        "target_mean": 0.49995723449750534
+      },
+      "raw": {
+        "rows": 245525,
+        "brier": 0.24905298975475482,
+        "bss": 378.8033693139403,
+        "pred_mean": 0.5176847396172691,
+        "target_mean": 0.49995723449750534
+      },
+      "best_iteration": 0
+    },
+    "2024": {
+      "anchor": {
+        "rows": 253507,
+        "brier": 0.24904274720867234,
+        "bss": 305.9080698989747,
+        "pred_mean": 0.509256604764141,
+        "target_mean": 0.4861049201797189
+      },
+      "raw": {
+        "rows": 253507,
+        "brier": 0.24756133287214857,
+        "bss": 898.9317925622298,
+        "pred_mean": 0.49357184932225007,
+        "target_mean": 0.4861049201797189
+      },
+      "best_iteration": 370
+    }
+  },
+  "temperature_grid_2022_2023": {
+    "t0.400": {
+      "rows": 492997,
+      "brier": 0.24660143247560512,
+      "bss": 1276.4459425312125,
+      "pred_mean": 0.5242833428132623,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.425": {
+      "rows": 492997,
+      "brier": 0.2465573146884627,
+      "bss": 1294.1079029672342,
+      "pred_mean": 0.5242797667064342,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.450": {
+      "rows": 492997,
+      "brier": 0.24651509792554951,
+      "bss": 1311.008814019332,
+      "pred_mean": 0.5242754735596716,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.475": {
+      "rows": 492997,
+      "brier": 0.2464747705113815,
+      "bss": 1327.1533498099286,
+      "pred_mean": 0.5242704454425321,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.500": {
+      "rows": 492997,
+      "brier": 0.246436320067837,
+      "bss": 1342.546465752892,
+      "pred_mean": 0.5242646647826532,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.525": {
+      "rows": 492997,
+      "brier": 0.24639973353442557,
+      "bss": 1357.1933904392597,
+      "pred_mean": 0.5242581143753628,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.550": {
+      "rows": 492997,
+      "brier": 0.24636499718925256,
+      "bss": 1371.0996172442647,
+      "pred_mean": 0.5242507773928103,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.575": {
+      "rows": 492997,
+      "brier": 0.24633209667062123,
+      "bss": 1384.270895679318,
+      "pred_mean": 0.524242637392612,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.600": {
+      "rows": 492997,
+      "brier": 0.24630101699922,
+      "bss": 1396.7132225095602,
+      "pred_mean": 0.5242336783259973,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.625": {
+      "rows": 492997,
+      "brier": 0.24627174260083554,
+      "bss": 1408.432832661033,
+      "pred_mean": 0.5242238845454552,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.650": {
+      "rows": 492997,
+      "brier": 0.24624425732953545,
+      "bss": 1419.436189939771,
+      "pred_mean": 0.5242132408118699,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.675": {
+      "rows": 492997,
+      "brier": 0.24621854449126582,
+      "bss": 1429.7299775848815,
+      "pred_mean": 0.5242017323011436,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.700": {
+      "rows": 492997,
+      "brier": 0.24619458686780368,
+      "bss": 1439.3210886794461,
+      "pred_mean": 0.5241893446103041,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.725": {
+      "rows": 492997,
+      "brier": 0.24617236674100962,
+      "bss": 1448.216616441378,
+      "pred_mean": 0.5241760637630912,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.750": {
+      "rows": 492997,
+      "brier": 0.2461518659173231,
+      "bss": 1456.4238444169764,
+      "pred_mean": 0.5241618762150261,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.775": {
+      "rows": 492997,
+      "brier": 0.24613306575244545,
+      "bss": 1463.9502365995204,
+      "pred_mean": 0.5241467688579607,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.800": {
+      "rows": 492997,
+      "brier": 0.2461159471761554,
+      "bss": 1470.8034274946158,
+      "pred_mean": 0.5241307290241078,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.825": {
+      "rows": 492997,
+      "brier": 0.24610049071720372,
+      "bss": 1476.9912121539885,
+      "pred_mean": 0.5241137444895573,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.850": {
+      "rows": 492997,
+      "brier": 0.24608667652823324,
+      "bss": 1482.521536199133,
+      "pred_mean": 0.5240958034772812,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.875": {
+      "rows": 492997,
+      "brier": 0.24607448441067448,
+      "bss": 1487.4024858546386,
+      "pred_mean": 0.5240768946596293,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.900": {
+      "rows": 492997,
+      "brier": 0.2460638938395652,
+      "bss": 1491.6422780120065,
+      "pred_mean": 0.5240570071603263,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.925": {
+      "rows": 492997,
+      "brier": 0.24605488398824807,
+      "bss": 1495.2492503423232,
+      "pred_mean": 0.5240361305559702,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.950": {
+      "rows": 492997,
+      "brier": 0.24604743375289687,
+      "bss": 1498.231851477494,
+      "pred_mean": 0.5240142548770477,
+      "target_mean": 0.5144960314160126
+    },
+    "t0.975": {
+      "rows": 492997,
+      "brier": 0.2460415217768293,
+      "bss": 1500.598631276917,
+      "pred_mean": 0.5239913706084665,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.000": {
+      "rows": 492997,
+      "brier": 0.24603712647456252,
+      "bss": 1502.3582311972316,
+      "pred_mean": 0.523967468689621,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.025": {
+      "rows": 492997,
+      "brier": 0.24603422605557024,
+      "bss": 1503.519374781437,
+      "pred_mean": 0.5239425405139952,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.050": {
+      "rows": 492997,
+      "brier": 0.2460327985477046,
+      "bss": 1504.0908582822588,
+      "pred_mean": 0.5239165779283186,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.075": {
+      "rows": 492997,
+      "brier": 0.24603282182024422,
+      "bss": 1504.0815414352314,
+      "pred_mean": 0.5238895732312842,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.100": {
+      "rows": 492997,
+      "brier": 0.24603427360653635,
+      "bss": 1503.500338394148,
+      "pred_mean": 0.5238615191718371,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.125": {
+      "rows": 492997,
+      "brier": 0.24603713152619874,
+      "bss": 1502.3562088428698,
+      "pred_mean": 0.5238324089470555,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.150": {
+      "rows": 492997,
+      "brier": 0.24604137310685634,
+      "bss": 1500.6581492933547,
+      "pred_mean": 0.5238022361996254,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.175": {
+      "rows": 492997,
+      "brier": 0.2460469758053776,
+      "bss": 1498.4151845839567,
+      "pred_mean": 0.5237709950149331,
+      "target_mean": 0.5144960314160126
+    },
+    "t1.200": {
+      "rows": 492997,
+      "brier": 0.24605391702859503,
+      "bss": 1495.6363595842292,
+      "pred_mean": 0.5237386799177809,
+      "target_mean": 0.5144960314160126
+    }
+  },
+  "blend_diagnostics": {
+    "w0.15": {
+      "full": {
+        "rows": 253507,
+        "brier": 0.24746297794167893,
+        "bss": 938.3041717618612,
+        "pred_mean": 0.48967162701282196,
+        "target_mean": 0.4861049201797189
+      },
+      "mar_jun": {
+        "rows": 143541,
+        "brier": 0.24724524471203527,
+        "bss": 1064.8190255322932,
+        "pred_mean": 0.4927247918507906,
+        "target_mean": 0.49031983893103714
+      },
+      "jul_aug": {
+        "rows": 74990,
+        "brier": 0.24755828549451442,
+        "bss": 851.7478285894664,
+        "pred_mean": 0.48794500694247045,
+        "target_mean": 0.4822509667955727
+      },
+      "sep_plus": {
+        "rows": 34976,
+        "brier": 0.24815220861783252,
+        "bss": 529.9169151736893,
+        "pred_mean": 0.48084342782105705,
+        "target_mean": 0.47706999085086915
+      }
+    },
+    "w0.25": {
+      "full": {
+        "rows": 253507,
+        "brier": 0.24745993570996225,
+        "bss": 939.5220049725706,
+        "pred_mean": 0.4900387726834357,
+        "target_mean": 0.4861049201797189
+      },
+      "mar_jun": {
+        "rows": 143541,
+        "brier": 0.24723409231606777,
+        "bss": 1069.281656611931,
+        "pred_mean": 0.4930379014579798,
+        "target_mean": 0.49031983893103714
+      },
+      "jul_aug": {
+        "rows": 74990,
+        "brier": 0.2475667541172364,
+        "bss": 848.356105547332,
+        "pred_mean": 0.488316387080541,
+        "target_mean": 0.4822509667955727
+      },
+      "sep_plus": {
+        "rows": 34976,
+        "brier": 0.248157770632238,
+        "bss": 527.6874204691584,
+        "pred_mean": 0.4814232578428094,
+        "target_mean": 0.47706999085086915
+      }
+    },
+    "w0.35": {
+      "full": {
+        "rows": 253507,
+        "brier": 0.24746044701793218,
+        "bss": 939.3173237106978,
+        "pred_mean": 0.4904059183540497,
+        "target_mean": 0.4861049201797189
+      },
+      "mar_jun": {
+        "rows": 143541,
+        "brier": 0.24722607829454157,
+        "bss": 1072.488467205801,
+        "pred_mean": 0.49335101106516926,
+        "target_mean": 0.49031983893103714
+      },
+      "jul_aug": {
+        "rows": 74990,
+        "brier": 0.2475785983965601,
+        "bss": 843.612416234607,
+        "pred_mean": 0.48868776721861157,
+        "target_mean": 0.4822509667955727
+      },
+      "sep_plus": {
+        "rows": 34976,
+        "brier": 0.24816897140725344,
+        "bss": 523.1976678789829,
+        "pred_mean": 0.48200308786456175,
+        "target_mean": 0.47706999085086915
+      }
+    },
+    "w0.50": {
+      "full": {
+        "rows": 253507,
+        "brier": 0.24746787686679944,
+        "bss": 936.3430871818234,
+        "pred_mean": 0.49095663685997043,
+        "target_mean": 0.4861049201797189
+      },
+      "mar_jun": {
+        "rows": 143541,
+        "brier": 0.24721994171432962,
+        "bss": 1074.944019685853,
+        "pred_mean": 0.49382067547595343,
+        "target_mean": 0.49031983893103714
+      },
+      "jul_aug": {
+        "rows": 74990,
+        "brier": 0.24760269417167374,
+        "bss": 833.9619455082436,
+        "pred_mean": 0.4892448374257172,
+        "target_mean": 0.4822509667955727
+      },
+      "sep_plus": {
+        "rows": 34976,
+        "brier": 0.24819634524592032,
+        "bss": 512.2250554581153,
+        "pred_mean": 0.4828728328971904,
+        "target_mean": 0.47706999085086915
+      }
+    }
+  },
+  "frozen_temperature": 1.0500000000000007,
+  "expert_2024": {
+    "full": {
+      "rows": 253507,
+      "brier": 0.2475503880495971,
+      "bss": 903.3131052398113,
+      "pred_mean": 0.4927923652130393,
+      "target_mean": 0.4861049201797189
+    },
+    "mar_jun": {
+      "rows": 143541,
+      "brier": 0.24725048503162647,
+      "bss": 1062.7221117262332,
+      "pred_mean": 0.4953862235119004,
+      "target_mean": 0.49031983893103714
+    },
+    "jul_aug": {
+      "rows": 74990,
+      "brier": 0.2477378678418306,
+      "bss": 779.8242578567316,
+      "pred_mean": 0.49110173811607,
+      "target_mean": 0.4822509667955727
+    },
+    "sep_plus": {
+      "rows": 34976,
+      "brier": 0.2483792212347218,
+      "bss": 438.92049008018574,
+      "pred_mean": 0.4857719830059524,
+      "target_mean": 0.47706999085086915
+    }
+  },
+  "v37_phase_base": {
+    "full": {
+      "rows": 253507,
+      "brier": 0.2474742041761663,
+      "bss": 933.8102073097488,
+      "pred_mean": 0.4891209085069013,
+      "target_mean": 0.4861049201797189
+    },
+    "mar_jun": {
+      "rows": 143541,
+      "brier": 0.24726785775806387,
+      "bss": 1055.7704155020774,
+      "pred_mean": 0.49225512744000643,
+      "target_mean": 0.49031983893103714
+    },
+    "jul_aug": {
+      "rows": 74990,
+      "brier": 0.24755191191655976,
+      "bss": 854.3004763952977,
+      "pred_mean": 0.4873879367353647,
+      "target_mean": 0.4822509667955727
+    },
+    "sep_plus": {
+      "rows": 34976,
+      "brier": 0.248154438272368,
+      "bss": 529.0231736949091,
+      "pred_mean": 0.47997368278842845,
+      "target_mean": 0.47706999085086915
+    }
+  },
+  "go_no_go": {
+    "fixed_weight": 0.25,
+    "minimum_full_gain": 15.0,
+    "maximum_phase_loss": 5.0,
+    "passes_full": false,
+    "passes_phases": false,
+    "submit": false
+  },
+  "feature_columns": [
+    "game_month",
+    "game_dayofweek",
+    "inning",
+    "top_bottom",
+    "game_type",
+    "balls_before",
+    "strikes_before",
+    "outs_before",
+    "run_top_before",
+    "run_bot_before",
+    "run_total_before",
+    "score_diff_home",
+    "score_diff_pitcher_team",
+    "runner_on_1b",
+    "runner_on_2b",
+    "runner_on_3b",
+    "num_runners_on",
+    "base_state",
+    "home_win_expectancy",
+    "away_win_expectancy",
+    "li",
+    "pitcher_id",
+    "batter_id",
+    "pitcher_hand",
+    "batter_hand",
+    "pitcher_team_id",
+    "batter_team_id",
+    "asof_pitcher_n",
+    "asof_pitcher_success_rate",
+    "asof_pitcher_reverse_rate",
+    "asof_pitcher_middle_rate",
+    "asof_pitcher_ball_rate",
+    "asof_pitcher_strike_rate",
+    "asof_pitcher_prev1_game_success_rate",
+    "asof_pitcher_prev3_game_success_rate",
+    "asof_pitcher_prev5_game_success_rate",
+    "asof_pitcher_prev1_game_middle_rate",
+    "asof_pitcher_prev3_game_middle_rate",
+    "asof_pitcher_prev5_game_middle_rate",
+    "asof_batter_n",
+    "asof_batter_success_rate",
+    "asof_batter_middle_rate",
+    "asof_pitcher_pitchmix_n",
+    "asof_pitcher_fastball_rate",
+    "asof_pitcher_breaking_rate",
+    "asof_pitcher_offspeed_rate",
+    "v14_season_pitcher_n",
+    "v14_season_pitcher_log_n",
+    "v14_season_pitcher_career_share",
+    "v14_season_pitcher_reliability_30",
+    "v14_season_pitcher_pitcher_success_prior",
+    "v14_season_pitcher_pitcher_success_delta_prior",
+    "v14_season_pitcher_pitcher_reverse_raw",
+    "v14_season_pitcher_pitcher_reverse_delta_prior",
+    "v14_season_pitcher_pitcher_reverse_posterior_sd_80",
+    "v14_season_pitcher_pitcher_middle_prior",
+    "v14_season_pitcher_pitcher_middle_true_smooth_80",
+    "v14_season_pitcher_pitcher_middle_posterior_sd_80",
+    "v14_season_pitcher_pitcher_ball_raw",
+    "v14_season_pitcher_pitcher_ball_delta_prior",
+    "v14_season_pitcher_pitcher_ball_true_smooth_80",
+    "v14_season_pitcher_pitcher_ball_posterior_sd_80",
+    "v14_season_pitcher_pitcher_strike_posterior_sd_80",
+    "v14_season_pitchmix_pitcher_fastball_raw",
+    "v14_season_pitchmix_pitcher_fastball_delta_prior",
+    "v14_season_pitchmix_pitcher_offspeed_delta_prior",
+    "v14_season_pitchmix_pitcher_offspeed_true_smooth_60",
+    "v14_season_batter_n",
+    "v14_season_batter_log_n",
+    "v14_season_batter_reliability_60",
+    "v14_season_batter_batter_success_raw",
+    "v14_season_batter_batter_success_delta_prior",
+    "v14_season_batter_batter_success_true_smooth_60",
+    "v14_season_batter_batter_middle_prior",
+    "v14_season_batter_batter_middle_raw",
+    "v14_season_batter_batter_middle_delta_prior",
+    "v14_season_batter_batter_middle_true_smooth_60",
+    "v28_experience_bucket",
+    "v28_success_smooth_200",
+    "v28_success_delta_raw",
+    "v28_reverse_delta_80",
+    "v28_ball_delta_80",
+    "v28_improvement_bucket",
+    "v28_recent_current_blend",
+    "v32_count_state",
+    "v32_hand_matchup",
+    "v32_inning_bucket",
+    "v32_pressure_bucket",
+    "v32_log_asof_pitcher_n",
+    "v32_pitcher_n_log",
+    "v32_context_reliability",
+    "v32_mix_entropy",
+    "v32_binomial_uncertainty",
+    "v32_control_fastball",
+    "v32_mix_delta_breaking",
+    "v32_mix_offspeed",
+    "v32_control_delta_offspeed",
+    "v32_control_other",
+    "v32_recent_mix_delta_other",
+    "v32_expected_spin_rate_std",
+    "v32_recent_extension_mean_shift_z",
+    "v32_expected_pitch",
+    "v32_mix_regime",
+    "v32_recent_form_bucket",
+    "v33_exact_context_n_log",
+    "v33_expected_success",
+    "v33_success_fourseam",
+    "v33_success_sinker",
+    "v33_success_cutter",
+    "v33_success_changeup",
+    "v33_success_splitter",
+    "v33_success_other",
+    "v33_expected_reverse",
+    "v33_official_expected_reverse",
+    "v33_context_gain_reverse",
+    "v33_reverse_sinker",
+    "v33_reverse_cutter",
+    "v33_reverse_slider",
+    "v33_reverse_changeup",
+    "v33_reverse_other",
+    "v33_expected_middle",
+    "v33_middle_sinker",
+    "v33_middle_slider",
+    "v33_middle_curve",
+    "v33_middle_splitter",
+    "v33_middle_other",
+    "v33_recent_delta_ball",
+    "v33_ball_fourseam",
+    "v33_ball_sinker",
+    "v33_expected_strike",
+    "v33_context_gain_strike",
+    "v33_strike_sinker",
+    "v33_strike_slider",
+    "v33_strike_changeup",
+    "v33_strike_splitter",
+    "v33_strike_other",
+    "v33_failure_load",
+    "v33_mix_fourseam",
+    "v33_mix_delta_changeup",
+    "v33_mix_other",
+    "v33_arsenal_rel_speed_separation",
+    "v33_expected_extension_mean",
+    "v33_recent_rel_height_shift_z",
+    "v33_arsenal_rel_height_separation",
+    "v33_role_avg_pitches",
+    "v33_role_inning_stress",
+    "v33_expected_pitch",
+    "v33_expected_failure",
+    "v33_role_bucket",
+    "v30_pitcher_last_anchor",
+    "v30_pitcher_last_middle",
+    "v30_pitcher_previous_season",
+    "v30_pitcher_previous_residual",
+    "v30_pitcher_previous_middle",
+    "v30_pitcher_previous_ball",
+    "v30_career_success",
+    "v30_tm_last_tm_control",
+    "v30_tm_last_tm_rel_speed_mean",
+    "v30_tm_last_tm_rel_speed_std",
+    "v30_tm_last_tm_spin_rate_mean",
+    "v30_tm_last_tm_induced_vert_break_mean",
+    "v30_tm_last_tm_horz_break_mean",
+    "v30_tm_last_tm_horz_break_std",
+    "v30_tm_last_tm_extension_mean",
+    "v30_tm_last_tm_rel_height_std",
+    "v30_tm_last_tm_control_fastball",
+    "v30_tm_previous_tm_n",
+    "v30_tm_previous_tm_control",
+    "v30_tm_previous_tm_spin_rate_std",
+    "v30_tm_previous_tm_horz_break_mean",
+    "v30_tm_previous_tm_extension_mean",
+    "v30_tm_previous_tm_rel_height_mean",
+    "v30_tm_previous_tm_rel_height_std",
+    "v30_tm_previous_tm_zone_speed_std",
+    "v30_tm_previous_tm_control_fastball",
+    "v30_tm_trend_tm_n",
+    "v30_tm_trend_tm_spin_rate_mean",
+    "v30_tm_trend_tm_induced_vert_break_mean",
+    "v30_tm_trend_tm_horz_break_std",
+    "v30_tm_trend_tm_rel_side_mean",
+    "v30_tm_half_delta_half_horz_break_mean",
+    "v30_hand_residual",
+    "v30_batter_last_batter_n",
+    "v30_batter_last_batter_residual",
+    "v30_batter_previous_season",
+    "v30_batter_previous_batter_n",
+    "v30_batter_previous_batter_residual",
+    "v30_team_last_team_n",
+    "v30_team_last_team_residual",
+    "v30_team_previous_season",
+    "v30_team_previous_team_n",
+    "v30_team_previous_team_residual",
+    "v30_team_prior_residual",
+    "v30_roster_status",
+    "v30_prior_residual_bucket",
+    "v30_tm_trend_bucket",
+    "v30_hand_minus_pitcher_residual",
+    "v34_career_anchor",
+    "v34_anchor_regime",
+    "v41_v30_anchor",
+    "v41_offset_anchor",
+    "v41_anchor_logit",
+    "v41_anchor_gap",
+    "v41_anchor_gap_reliable",
+    "v41_current_gap",
+    "v41_current_gap_reliable",
+    "v41_career_gap",
+    "v41_formula_gap",
+    "v41_formula_gap_reliable",
+    "v41_expected_failure_union",
+    "v41_success_union_gap",
+    "v41_expected_command",
+    "v41_recent_consensus",
+    "v41_recent_gap",
+    "v41_recent_acceleration",
+    "v41_current_reliability",
+    "v41_anchor_uncertainty",
+    "v41_volume_regime",
+    "v41_command_regime",
+    "v41_anchor_regime"
+  ],
+  "cat_columns": [
+    "top_bottom",
+    "game_type",
+    "base_state",
+    "pitcher_id",
+    "batter_id",
+    "pitcher_hand",
+    "batter_hand",
+    "pitcher_team_id",
+    "batter_team_id",
+    "v32_count_state",
+    "v32_hand_matchup",
+    "v32_inning_bucket",
+    "v32_pressure_bucket",
+    "v28_experience_bucket",
+    "v28_improvement_bucket",
+    "v32_expected_pitch",
+    "v32_mix_regime",
+    "v32_recent_form_bucket",
+    "v33_expected_pitch",
+    "v33_expected_failure",
+    "v33_role_bucket",
+    "v30_roster_status",
+    "v30_prior_residual_bucket",
+    "v30_tm_trend_bucket",
+    "v34_anchor_regime",
+    "v41_volume_regime",
+    "v41_command_regime",
+    "v41_anchor_regime"
+  ],
+  "final_iterations": 371,
+  "elapsed_seconds": 322.22327971458435
+}

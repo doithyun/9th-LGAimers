@@ -1,0 +1,33 @@
+{
+  "rows": 253507,
+  "r1_oof_score": 963.7380576653643,
+  "best_group": {
+    "name": "gt_pred10_count",
+    "columns": "game_type+pred10+count",
+    "shrink": 150.0,
+    "scale": 0.25,
+    "gain_all": 6.836438968338371,
+    "gain_jun": 3.4650154019489037,
+    "gain_julaug": 10.277810761083515,
+    "gain_late": 3.7506741543569433,
+    "min_gain": 3.4650154019489037
+  },
+  "best_r_signal": {
+    "r_scale": 0.44999999999999996,
+    "gain_all": 0.0,
+    "gain_jun": 0.0,
+    "gain_julaug": 0.0,
+    "gain_late": 0.0,
+    "min_gain": 0.0
+  },
+  "best_ridge": {
+    "alpha": 0.3,
+    "scale": 0.2,
+    "gain_all": 2.013621589125364,
+    "gain_jun": 3.8552500395637708,
+    "gain_julaug": 1.502867827096793,
+    "gain_late": 0.7627946937537899,
+    "min_gain": 0.7627946937537899
+  },
+  "seconds": 534.6826238632202
+}

@@ -1,0 +1,15 @@
+{
+  "version": "p10_regime_upshift_1",
+  "state": "p10_r_prior_state_2025.joblib",
+  "current_strength": 100.0,
+  "max_rate_improvement": 0.08,
+  "alpha": 0.20,
+  "max_probability_correction": 0.012,
+  "apply_game_type": "R",
+  "validation_break_even_uniform_rate_increase": 0.005763,
+  "validation_expected_gain_if_rate_plus_0.005": -1.984046,
+  "validation_expected_gain_if_rate_plus_0.010": 11.024753,
+  "uses_test_distribution": false,
+  "uses_other_test_rows": false,
+  "uses_test_labels": false
+}

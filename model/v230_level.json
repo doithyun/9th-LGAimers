@@ -1,0 +1,82 @@
+{
+  "f_shift": 0.0,
+  "r_shift": 0.008,
+  "slope": 1.05,
+  "centre_logit": -0.05201172208817974,
+  "centre_probability": 0.487,
+  "rationale": "frozen scalar, applied per row from that row's game_type",
+  "uses_other_test_rows": false,
+  "uses_test_distribution": false,
+  "uses_2025_labels": false,
+  "ahead_r": 0.0,
+  "ahead_f": 0.0,
+  "ahead_mean_r": 0.2856,
+  "ahead_mean_f": 0.2704,
+  "v470": {
+    "pitcher_m0": 0.510554,
+    "k_low": 25.0,
+    "k_high": 400.0,
+    "train_season": 2024,
+    "train_rows": 253507,
+    "anchor": {
+      "g1_r": 0.5650411414918322,
+      "g2_r": 0.432605359356054,
+      "lo_m_r": 0.0014412965488728895,
+      "lo_s_r": 0.045180832640741575,
+      "hi_m_r": 0.0033437996458125716,
+      "hi_s_r": 0.03605193319526433,
+      "g1_f": 0.5750083305564812,
+      "g2_f": 0.38683772075974676,
+      "lo_m_f": 0.004304674259279223,
+      "lo_s_f": 0.06257730010852393,
+      "hi_m_f": 0.007048427621148501,
+      "hi_s_f": 0.03882040847252233
+    },
+    "beta": {
+      "month_early_r": 0.0,
+      "month_mid_r": 0.0,
+      "month_early_f": 0.0,
+      "month_mid_f": 0.0,
+      "pitcher_r": 0.0,
+      "pitcher_f": 0.0,
+      "pitchhi_r": 0.0,
+      "pitchhi_f": 0.0
+    }
+  },
+  "v600": {
+    "blend_weight": 0.0,
+    "blend_weight_r": 0.0,
+    "blend_weight_f": 0.0,
+    "anchor_old": {
+      "F": -0.1140363430549908,
+      "R": -0.03315572071497253
+    },
+    "regime": "abs",
+    "backend": "lightgbm"
+  },
+  "v710": {
+    "anchor": {
+      "sharp_r": 0.0188560013732072,
+      "midsharp_r": 0.01913816883540678,
+      "midlevel_r": 0.9897817442652515,
+      "sharp_f": -0.062024620966811064,
+      "midsharp_f": -0.059220897758183184,
+      "midlevel_f": 0.9893757241869054
+    },
+    "train_season": 2024,
+    "beta": {
+      "sharp_r": 0.0,
+      "sharp_f": -0.18,
+      "midsharp_r": 0.0,
+      "midsharp_f": 0.0,
+      "midlevel_r": 0.0,
+      "midlevel_f": 0.0
+    }
+  },
+  "probe": {
+    "source": "baseball_submit_p1.zip",
+    "axis": "v710.beta.sharp_f",
+    "value": -0.18,
+    "row_independent": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "f_shift": 0.0,
+  "r_shift": 0.008,
+  "slope": 1.05,
+  "centre_logit": -0.05201172208817974,
+  "centre_probability": 0.487,
+  "rationale": "frozen scalar, applied per row from that row's game_type",
+  "uses_other_test_rows": false,
+  "uses_test_distribution": false,
+  "uses_2025_labels": false,
+  "ahead_r": 0.0,
+  "ahead_f": 0.0,
+  "ahead_mean_r": 0.2856,
+  "ahead_mean_f": 0.2704
+}

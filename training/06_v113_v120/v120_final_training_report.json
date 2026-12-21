@@ -1,0 +1,30 @@
+{
+  "rows": 30010,
+  "target_rate": 0.45928023992002664,
+  "features": 66,
+  "uses_ids": false,
+  "models": {
+    "d4": {
+      "iterations": 500,
+      "depth": 4,
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 60.0,
+      "random_strength": 1.0,
+      "random_seed": 2026,
+      "fit_seconds": 31.63766029989347,
+      "tree_count": 500,
+      "path": "v120_f_noids_d4_2025.cbm"
+    },
+    "d5": {
+      "iterations": 400,
+      "depth": 5,
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 100.0,
+      "random_strength": 1.0,
+      "random_seed": 2026,
+      "fit_seconds": 32.779953999910504,
+      "tree_count": 400,
+      "path": "v120_f_noids_d5_2025.cbm"
+    }
+  }
+}
