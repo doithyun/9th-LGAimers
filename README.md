@@ -33,7 +33,9 @@ $$
 BS=\frac{1}{N}\sum_{i=1}^{N}(p_i-y_i)^2,\qquad r=\frac{1}{N}\sum_{i=1}^{N} y_i
 $$
 
-$$\operatorname{Score}=\max\left(0,\;100000\left(1-\frac{BS}{r(1-r)}\right)\right)$$
+```math
+\mathrm{Score} = \max\left(0, 100000\left(1-\frac{BS}{r(1-r)}\right)\right)
+```
 
 $p_i$는 예측 확률, $y_i$는 실제 이진 정답, $r$은 평가 데이터의 비공개 평균 제구 성공률입니다. 따라서 분류 정확도와 함께 예측 확률의 보정(calibration)이 중요합니다.
 
@@ -110,9 +112,9 @@ $$
 
 V230의 logit 기울기 1.05와 R행 수준 이동(+0.008)을 유지하며 P1 계열의 F 과신 완화 및 P12의 R 적응 보정을 적용합니다. P12는 해당 행의 누적 제구 성공률과 공식 2024 데이터로 저장한 투수별 prior의 양의 차이를 사용하며, 표본 수에 따라 보정량을 축소합니다.
 
-$$
-\Delta p=\min\left(\frac{1}{15}\frac{n}{n+100}\operatorname{clip}(r_{\mathrm{current}}-r_{\mathrm{prior}},0,0.08),\;0.00533333\right)
-$$
+```math
+\Delta p = \min\left(\frac{1}{15}\frac{n}{n+100}\mathrm{clip}(r_{\mathrm{current}}-r_{\mathrm{prior}},0,0.08), 0.00533333\right)
+```
 
 R행의 예측에 $\Delta p$를 더하고 최종 확률을 유효 범위로 제한합니다. 실제 구현은 [`model/p10_regime_upshift.py`](model/p10_regime_upshift.py), 보정 설정은 [`model/p10_regime_upshift.json`](model/p10_regime_upshift.json)에 있습니다.
 
